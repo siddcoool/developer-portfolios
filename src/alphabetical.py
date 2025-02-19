@@ -1,5 +1,7 @@
 import re
 
+import utils.transport
+import utils.session
 def sort_lists_alphabetically(lines):
     header_pattern = re.compile(r'^##\s+([A-Z])')
     current_header = None
